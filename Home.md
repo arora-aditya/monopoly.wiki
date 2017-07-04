@@ -1,5 +1,5 @@
 # Welcome to the monopoly wiki!
-## The game was created as part of my class 11th and 12th Computer Science Project.
+## The game was created using the skills I had acquired in my class 11th and 12th Computer Science Course.
 
 It involves a very basic generation of the board using '-' and '|'
 
