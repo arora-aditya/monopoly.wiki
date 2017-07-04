@@ -3,7 +3,7 @@
 
 It involves a very basic generation of the board using '-' and '|'
 
-The Players play monopoly on a digital interface, inputing options(Yes/No) on whether to buy the property they landen on. The cash is automatically deducted.
+The Players play monopoly on a digital interface, inputing options(Yes/No) on whether to buy the property they landend on. The cash is automatically deducted.
 
 If the player lands on the opponent's owned property, the rent is automatically deducted from the player.
 
